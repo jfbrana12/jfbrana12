@@ -9,6 +9,7 @@
 <br />
 
 [![University of Oviedo](https://img.shields.io/badge/University_of_Oviedo-M.Sc._TCCM-4f46e5?style=flat-square&logo=academia&logoColor=white)](https://www.uniovi.es/)
+[![Google Antigravity for Science](https://img.shields.io/badge/Google_Antigravity-Science_Program-4285F4?style=flat-square&logo=google&logoColor=white)](https://antigravity.google/use-cases/science)
 [![Research Focus](https://img.shields.io/badge/Focus-QCT_%C2%B7_Electronic_Structure_%C2%B7_HPC-0284c7?style=flat-square)](#current-research--masters-thesis-tfm)
 [![Location](https://img.shields.io/badge/Asturias-Spain-334155?style=flat-square&logo=googlemaps&logoColor=white)](#academic-background)
 <br />
@@ -31,7 +32,8 @@ My work sits at the intersection of **quantum electronic structure theory**, **r
 ### Current Research — Master's Thesis (TFM)
 
 > **Exhaustive Spatial Sampling, Electronic Correlation Effects, and Quantum Chemical Topology of the Exchange-Correlation Potential $V_{xc}(\mathbf{r})$ across the Chemical Bonding Spectrum**  
-> *Department of Physical and Analytical Chemistry, University of Oviedo · QCT / IQA Ecosystem (`Promolden`)*
+> *Department of Physical and Analytical Chemistry, University of Oviedo · QCT / IQA Ecosystem (`Promolden`)*  
+> *Selected for the [**Google Antigravity for Science Program**](https://antigravity.google/use-cases/science)*
 
 While Bader's QTAIM ($`\rho(\mathbf{r})`$) and the Molecular Electrostatic Potential ($`V_{\text{mep}}(\mathbf{r})`$) are classic real-space descriptors, they do not directly resolve two-body quantum exchange-correlation energetics. My thesis investigates the full 3D topology of the scalar exchange-correlation potential derived from the second-order reduced density matrix (2-RDM):
 
@@ -42,6 +44,7 @@ $$
 - **Real-Space Covalent Channels**: Mapping critical points — $(3,-3)$ attractors, $(3,-1)$ bond critical points, non-nuclear maxima (NNMs), and zero-flux basins — to connect $V_{xc}(\mathbf{r})$ with **Interacting Quantum Atoms (IQA)** exchange channels ($V_{xc}^{AB}$) and the **Ehrenfest force field** ($\mathbf{F}_{xc}$).
 - **Electronic Correlation & Bonding Regimes**: Systematic comparison of **HF**, **KS-DFT**, exact **2-RDM multiconfigurational wavefunctions (CASSCF / MRCI)**, and **RDMFT / Natural Orbital Functionals** across covalent, polar, charge-shift ($\text{F}_2$, $\text{H}_2\text{O}_2$), ionic ($\text{LiF}$), metallic/NNM ($\text{C}_2$, $\text{Li}_n$), multicentric, and non-covalent (`S66` / `IONIC-HB`) complexes.
 - **Algorithmic & HPC Workflows**: Multiresolution bisection spatial sampling (`CRITVXC`) with Poincaré–Hopf topological verification and hybrid **3D Tricubic Interpolation (TIM) + analytical Newton–Raphson refinement** in **Promolden** (Fortran/OpenMP), coupled with **ORCA 6**, **GAMESS-US**, **Molpro**, and reproducible Python analysis pipelines.
+- **Google Antigravity for Science Program**: M.Sc. thesis project selected among **10,000 scientists worldwide**, providing top-tier access to Google's frontier models at no cost to accelerate theoretical research, scientific software engineering, and automated computational workflows.
 
 ---
 
@@ -97,7 +100,7 @@ A self-contained **C11** electronic structure code implementing closed-shell **H
 
 | Period | Degree / Program | Institution | Highlights |
 | :--- | :--- | :--- | :--- |
-| **2025 – 2027** | **M.Sc. in Theoretical Chemistry and Computational Modelling (TCCM)** | University of Oviedo *(European Interuniversity Master's)* | Intensive modules across the TCCM consortium (incl. University of Groningen); M.Sc. Thesis on $V_{xc}(\mathbf{r})$ Quantum Chemical Topology |
+| **2025 – 2027** | **M.Sc. in Theoretical Chemistry and Computational Modelling (TCCM)** | University of Oviedo *(European Interuniversity Master's)* | Intensive modules across the TCCM consortium (incl. University of Groningen); M.Sc. Thesis on $V_{xc}(\mathbf{r})$ QCT — **selected for the Google Antigravity for Science Program** |
 | **2021 – 2025** | **B.Sc. in Chemistry (Bilingual English / Spanish)** | University of Oviedo | Thesis on Spin-Crossover Nanoparticles (9/10); *Matrícula de Honor* in Biochemistry & Toxicology |
 
 **Languages**: Spanish *(Native)* · English *(Advanced — bilingual B.Sc. & academic year in Ireland)* · German *(Working knowledge)*
