@@ -11,11 +11,10 @@
 [![University of Oviedo](https://img.shields.io/badge/University_of_Oviedo-M.Sc._TCCM-4f46e5?style=flat-square&logo=academia&logoColor=white)](https://www.uniovi.es/)
 [![Research Focus](https://img.shields.io/badge/Focus-QCT_%C2%B7_Electronic_Structure_%C2%B7_HPC-0284c7?style=flat-square)](#current-research--masters-thesis-tfm)
 [![Location](https://img.shields.io/badge/Asturias-Spain-334155?style=flat-square&logo=googlemaps&logoColor=white)](#academic-background)
+<br />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Fern%C3%A1ndez_Bra%C3%B1a-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/juan-fern%C3%A1ndez-bra%C3%B1a-a6b972336/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--1157--8938-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1157-8938)
 [![Email](https://img.shields.io/badge/Contact-j.fbrana12%40gmail.com-c026d3?style=flat-square&logo=gmail&logoColor=white)](mailto:j.fbrana12@gmail.com)
-<!-- Uncomment once you want to add LinkedIn or ORCID:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Fern%C3%A1ndez_Bra%C3%B1a-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0000--0000--0000-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0000-0000-0000)
--->
 
 </div>
 
@@ -108,6 +107,6 @@ A self-contained **C11** electronic structure code implementing closed-shell **H
 <div align="center">
 
 <sub>Open to research collaborations in <b>Quantum Chemical Topology</b>, <b>Electronic Structure Methods</b>, and <b>Scientific Software Engineering</b>.</sub><br />
-<sub>📫 Reach out at <a href="mailto:j.fbrana12@gmail.com">j.fbrana12@gmail.com</a></sub>
+<sub>📫 <a href="mailto:j.fbrana12@gmail.com">j.fbrana12@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/juan-fern%C3%A1ndez-bra%C3%B1a-a6b972336/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://orcid.org/0009-0001-1157-8938">ORCID</a></sub>
 
 </div>
