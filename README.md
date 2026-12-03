@@ -33,7 +33,7 @@ My work sits at the intersection of **quantum electronic structure theory**, **r
 > **Exhaustive Spatial Sampling, Electronic Correlation Effects, and Quantum Chemical Topology of the Exchange-Correlation Potential $V_{xc}(\mathbf{r})$ across the Chemical Bonding Spectrum**  
 > *Department of Physical and Analytical Chemistry, University of Oviedo · QCT / IQA Ecosystem (`Promolden`)*
 
-While Bader's QTAIM ($\rho(\mathbf{r})$) and the Molecular Electrostatic Potential ($V_{\text{mep}}(\mathbf{r})$) are classic real-space descriptors, they do not directly resolve two-body quantum exchange-correlation energetics. My thesis investigates the full 3D topology of the scalar exchange-correlation potential derived from the second-order reduced density matrix (2-RDM):
+While Bader's QTAIM ($`\rho(\mathbf{r})`$) and the Molecular Electrostatic Potential ($`V_{\text{mep}}(\mathbf{r})`$) are classic real-space descriptors, they do not directly resolve two-body quantum exchange-correlation energetics. My thesis investigates the full 3D topology of the scalar exchange-correlation potential derived from the second-order reduced density matrix (2-RDM):
 
 $$
 V_{xc}(\mathbf{r}) = \int \frac{\rho_{xc}(\mathbf{r}, \mathbf{r}_2)}{|\mathbf{r} - \mathbf{r}_2|}\,\mathrm{d}\mathbf{r}_2
@@ -77,7 +77,7 @@ A self-contained **C11** electronic structure code implementing closed-shell **H
 
 ### Previous Research
 
-- **Spin-Crossover Nanomaterials (B.Sc. Thesis & Congress Abstract, 2025–2026)** — *Size-Dependent Cooperativity and Hysteresis Broadening in $\text{[Fe(Htrz)}_2\text{(trz)]}\,\text{(BF}_4\text{)}$ Nanoparticles* (Dept. of Organic & Inorganic Chemistry, University of Oviedo; Grade: 9/10; abstract submitted to *MultiChem PhD Multidisciplinary Chemical Congress / RSEQ Asturias 2026*). Controlled nanoscale particle synthesis via reverse micelles, IR and DSC characterization, demonstrating a **10 °C broadening of the thermal hysteresis loop** toward bistable molecular memory devices.
+- **Spin-Crossover Nanomaterials (B.Sc. Thesis & Congress Abstract, 2025–2026)** — <em>Size-Dependent Cooperativity and Hysteresis Broadening in &#91;Fe(Htrz)<sub>2</sub>(trz)&#93;(BF<sub>4</sub>) Nanoparticles</em> (Dept. of Organic & Inorganic Chemistry, University of Oviedo; Grade: 9/10; abstract submitted to *MultiChem PhD Multidisciplinary Chemical Congress / RSEQ Asturias 2026*). Controlled nanoscale particle synthesis via reverse micelles, IR and DSC characterization, demonstrating a **10 °C broadening of the thermal hysteresis loop** toward bistable molecular memory devices.
 
 ---
 
